@@ -1,14 +1,14 @@
 # Ejafi Games Quality of Life (EGQoL)
 
-EGQoL is a NeoForge mod for Minecraft 1.21.1 that adds small conveniences to vanilla play. It must be installed on both the server and the client.
+EGQoL is a NeoForge mod for Minecraft 1.21.1 that adds small conveniences to vanilla play. You need it on both the server and the client.
 
 ## Player Guide
 
 ### String from Wool
 
-Put any wool and a pair of shears in a crafting grid to get 4 String. The shears stay in the grid and lose 1 durability, so a full stack of wool converts with one shift-click. Shears break when their last point of durability is used, and Unbreaking doesn't reduce the cost. Any shears in the `c:tools/shear` tag work, including modded ones.
+Put any wool and a pair of shears in a crafting grid and you get 4 String. The shears stay in the grid and lose 1 durability, so you can convert a full stack of wool with one shift-click. The shears break when they use their last point of durability, and Unbreaking doesn't reduce the cost. Any shears in the `c:tools/shear` tag work, modded ones included.
 
-A datapack can change the yield by overriding `data/egqol/recipe/crafting/string_from_wool.json`.
+If you want a different yield, override `data/egqol/recipe/crafting/string_from_wool.json` in a datapack.
 
 ## Development
 
