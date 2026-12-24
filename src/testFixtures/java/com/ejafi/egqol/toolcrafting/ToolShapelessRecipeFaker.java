@@ -10,7 +10,7 @@ final class ToolShapelessRecipeFaker {
     private static final Faker FAKER = new Faker();
 
     private final String group = FAKER.lorem().word();
-    private final CraftingBookCategory category = FAKER.options().option(CraftingBookCategory.class);
+    private final CraftingBookCategory category = FAKER.selection().oneOf(CraftingBookCategory.class);
     private final ItemStack result = new IngredientStackFaker().generate();
     private List<ItemStack> ingredientStacks =
             List.of(new IngredientStackFaker().generate(), new ToolStackFaker().generate());

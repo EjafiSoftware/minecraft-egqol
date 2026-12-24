@@ -112,7 +112,7 @@ On this NeoForge build, `@EventBusSubscriber` registers each handler on the bus 
 
 ## Coding standards
 
-Code follows the frie-skills skills `brandon-standards` with its `references/java.md`, `neoforge-modding`, and `engineering-patterns`. Only the repo-specific facts below are recorded here.
+Code follows the frie skills `frie-core:engineering-patterns`, `frie-java:standards`, `frie-gamedev:standards`, and `frie-neoforge:standards`. Only the repo-specific facts below are recorded here.
 
 - The mod has no `api` package.
 - A new feature gets its own package under `com.ejafi.egqol` with a `register(IEventBus)` that `Egqol` calls, and a row in the feature table above.
