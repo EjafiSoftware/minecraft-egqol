@@ -14,7 +14,7 @@ final class ToolStackFaker {
             .filter(item -> item.getDefaultInstance().has(DataComponents.MAX_DAMAGE))
             .toList();
 
-    private final Item item = FAKER.options().nextElement(TOOLS);
+    private final Item item = FAKER.selection().oneOf(TOOLS);
     private int remainingDurability =
             FAKER.number().numberBetween(2, item.getDefaultInstance().getMaxDamage() + 1);
     private boolean unbreakable;

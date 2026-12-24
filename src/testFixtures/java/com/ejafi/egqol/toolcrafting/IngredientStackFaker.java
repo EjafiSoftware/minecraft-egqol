@@ -29,7 +29,7 @@ final class IngredientStackFaker {
     }
 
     ItemStack generate() {
-        var stack = new ItemStack(FAKER.options().nextElement(candidates));
+        var stack = new ItemStack(FAKER.selection().oneOf(candidates));
         stack.setCount(FAKER.number().numberBetween(1, stack.getMaxStackSize() + 1));
         return stack;
     }

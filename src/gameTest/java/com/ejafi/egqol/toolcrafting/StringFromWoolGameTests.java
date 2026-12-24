@@ -74,7 +74,7 @@ public final class StringFromWoolGameTests {
                 .flatMap(HolderSet::stream)
                 .map(Holder::value)
                 .toList();
-        return FAKER.options().nextElement(members);
+        return FAKER.selection().oneOf(members);
     }
 
     private static ToolShapelessRecipe findRecipe(GameTestHelper helper, CraftingInput grid) {
